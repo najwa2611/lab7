@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black_bg">#121212</color>
+    <color name="dark_red">#2A0A0E</color>
+    <color name="deep_garnet">#5A0F1A</color>
+    <color name="vibrant_red">#8E1B2D</color>
+    <color name="soft_pink">#C9A2A6</color>
+    <color name="white">#FFFFFF</color>
+</resources>

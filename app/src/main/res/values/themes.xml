@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.Lab7" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">@color/dark_red</item>
+        <item name="colorPrimaryDark">@color/black_bg</item>
+        <item name="colorAccent">@color/vibrant_red</item>
+    </style>
+</resources>
